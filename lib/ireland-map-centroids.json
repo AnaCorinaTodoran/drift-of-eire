@@ -1,0 +1,272 @@
+{
+  "northern-ireland": {
+    "x": 445,
+    "y": 151,
+    "bounds": {
+      "minX": 285,
+      "maxX": 605,
+      "minY": 27,
+      "maxY": 274
+    }
+  },
+  "carlow": {
+    "x": 445,
+    "y": 534,
+    "bounds": {
+      "minX": 410,
+      "maxX": 480,
+      "minY": 490,
+      "maxY": 578
+    }
+  },
+  "cavan": {
+    "x": 375,
+    "y": 272,
+    "bounds": {
+      "minX": 299,
+      "maxX": 450,
+      "minY": 218,
+      "maxY": 325
+    }
+  },
+  "clare": {
+    "x": 176,
+    "y": 502,
+    "bounds": {
+      "minX": 79,
+      "maxX": 273,
+      "minY": 444,
+      "maxY": 560
+    }
+  },
+  "cork": {
+    "x": 185,
+    "y": 684,
+    "bounds": {
+      "minX": 45,
+      "maxX": 325,
+      "minY": 592,
+      "maxY": 775
+    }
+  },
+  "donegal": {
+    "x": 322,
+    "y": 94,
+    "bounds": {
+      "minX": 212,
+      "maxX": 431,
+      "minY": 0,
+      "maxY": 187
+    }
+  },
+  "dublin": {
+    "x": 507,
+    "y": 395,
+    "bounds": {
+      "minX": 475,
+      "maxX": 539,
+      "minY": 351,
+      "maxY": 440
+    }
+  },
+  "galway": {
+    "x": 173,
+    "y": 407,
+    "bounds": {
+      "minX": 37,
+      "maxX": 310,
+      "minY": 334,
+      "maxY": 480
+    }
+  },
+  "kildare": {
+    "x": 444,
+    "y": 444,
+    "bounds": {
+      "minX": 403,
+      "maxX": 486,
+      "minY": 387,
+      "maxY": 502
+    }
+  },
+  "kilkenny": {
+    "x": 388,
+    "y": 557,
+    "bounds": {
+      "minX": 344,
+      "maxX": 432,
+      "minY": 495,
+      "maxY": 620
+    }
+  },
+  "kerry": {
+    "x": 88,
+    "y": 639,
+    "bounds": {
+      "minX": 0,
+      "maxX": 175,
+      "minY": 555,
+      "maxY": 724
+    }
+  },
+  "longford": {
+    "x": 340,
+    "y": 332,
+    "bounds": {
+      "minX": 302,
+      "maxX": 379,
+      "minY": 290,
+      "maxY": 373
+    }
+  },
+  "louth": {
+    "x": 493,
+    "y": 296,
+    "bounds": {
+      "minX": 458,
+      "maxX": 527,
+      "minY": 256,
+      "maxY": 337
+    }
+  },
+  "limerick": {
+    "x": 217,
+    "y": 567,
+    "bounds": {
+      "minX": 147,
+      "maxX": 288,
+      "minY": 521,
+      "maxY": 613
+    }
+  },
+  "leitrim": {
+    "x": 305,
+    "y": 250,
+    "bounds": {
+      "minX": 256,
+      "maxX": 355,
+      "minY": 183,
+      "maxY": 317
+    }
+  },
+  "laois": {
+    "x": 384,
+    "y": 475,
+    "bounds": {
+      "minX": 337,
+      "maxX": 431,
+      "minY": 433,
+      "maxY": 517
+    }
+  },
+  "meath": {
+    "x": 448,
+    "y": 348,
+    "bounds": {
+      "minX": 382,
+      "maxX": 514,
+      "minY": 295,
+      "maxY": 400
+    }
+  },
+  "monaghan": {
+    "x": 429,
+    "y": 247,
+    "bounds": {
+      "minX": 383,
+      "maxX": 475,
+      "minY": 195,
+      "maxY": 298
+    }
+  },
+  "mayo": {
+    "x": 140,
+    "y": 296,
+    "bounds": {
+      "minX": 42,
+      "maxX": 238,
+      "minY": 210,
+      "maxY": 382
+    }
+  },
+  "offaly": {
+    "x": 361,
+    "y": 448,
+    "bounds": {
+      "minX": 296,
+      "maxX": 425,
+      "minY": 392,
+      "maxY": 504
+    }
+  },
+  "roscommon": {
+    "x": 265,
+    "y": 338,
+    "bounds": {
+      "minX": 211,
+      "maxX": 320,
+      "minY": 254,
+      "maxY": 422
+    }
+  },
+  "sligo": {
+    "x": 230,
+    "y": 240,
+    "bounds": {
+      "minX": 173,
+      "maxX": 288,
+      "minY": 184,
+      "maxY": 296
+    }
+  },
+  "tipperary": {
+    "x": 315,
+    "y": 534,
+    "bounds": {
+      "minX": 250,
+      "maxX": 379,
+      "minY": 442,
+      "maxY": 627
+    }
+  },
+  "waterford": {
+    "x": 358,
+    "y": 637,
+    "bounds": {
+      "minX": 287,
+      "maxX": 428,
+      "minY": 597,
+      "maxY": 678
+    }
+  },
+  "westmeath": {
+    "x": 368,
+    "y": 366,
+    "bounds": {
+      "minX": 309,
+      "maxX": 428,
+      "minY": 319,
+      "maxY": 413
+    }
+  },
+  "wexford": {
+    "x": 472,
+    "y": 578,
+    "bounds": {
+      "minX": 421,
+      "maxX": 523,
+      "minY": 514,
+      "maxY": 642
+    }
+  },
+  "wicklow": {
+    "x": 493,
+    "y": 483,
+    "bounds": {
+      "minX": 446,
+      "maxX": 539,
+      "minY": 429,
+      "maxY": 536
+    }
+  }
+}
