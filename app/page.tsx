@@ -30,7 +30,7 @@ export default function HomePage() {
   }));
 
   // Interleave posts and locations
-  const recentDrifts: typeof recentPosts = [];
+  const recentDrifts: Array<{ slug: string; title: string; image: string; type: "post" | "location" }> = [];
   let pi = 0,
     li = 0;
   while (pi < recentPosts.length || li < recentLocations.length) {

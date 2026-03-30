@@ -84,18 +84,16 @@ export default function HomeContent({
           </span>
         </div>
 
-        <motion.div
+        <div
           ref={scrollRef}
-          className="flex gap-5 px-6 lg:px-10 overflow-x-auto hide-scrollbar cursor-grab active:cursor-grabbing"
-          drag="x"
-          dragConstraints={scrollRef}
-          style={{ touchAction: "pan-y" }}
+          className="flex gap-5 px-6 lg:px-10 overflow-x-auto hide-scrollbar scroll-smooth snap-x snap-mandatory md:snap-none"
+          style={{ WebkitOverflowScrolling: "touch" }}
         >
           {recentDrifts.map((drift, i) => (
             <Link
               key={`${drift.type}-${drift.slug}`}
               href={drift.slug}
-              className="relative w-[300px] md:w-[400px] h-[200px] md:h-[260px] rounded-xl overflow-hidden flex-shrink-0 group"
+              className="relative w-[280px] md:w-[400px] h-[200px] md:h-[260px] rounded-xl overflow-hidden flex-shrink-0 group snap-start"
               draggable={false}
             >
               <Image
@@ -118,7 +116,7 @@ export default function HomeContent({
               <div className="absolute inset-0 rounded-xl border border-[#c8a96e]/0 group-hover:border-[#c8a96e]/20 transition-all duration-500" />
             </Link>
           ))}
-        </motion.div>
+        </div>
       </section>
 
       {/* Featured Posts — Bento grid with links */}
@@ -266,7 +264,7 @@ export default function HomeContent({
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ delay: 0.4, duration: 0.6 }}
-              className="absolute -bottom-6 -right-6 md:right-[-2rem] glass-warm rounded-xl p-5 max-w-[220px]"
+              className="absolute -bottom-6 right-4 md:-right-6 glass-warm rounded-xl p-5 max-w-[220px]"
             >
               <span className="text-lg mb-1 block">🧚</span>
               <span className="text-[10px] tracking-[0.2em] uppercase text-[#c8a96e] block mb-1">
@@ -438,19 +436,19 @@ function FeaturedCard({
             : "(max-width: 768px) 100vw, 33vw"
         }
       />
-      <div className="absolute inset-0 bg-gradient-to-t from-[#0d0c0a]/90 via-[#0d0c0a]/20 to-transparent opacity-60 group-hover:opacity-90 transition-opacity duration-500" />
+      <div className="absolute inset-0 bg-gradient-to-t from-[#0d0c0a]/90 via-[#0d0c0a]/20 to-transparent opacity-90 md:opacity-60 md:group-hover:opacity-90 transition-opacity duration-500" />
       <div className="absolute inset-0 flex flex-col justify-end p-6">
-        <span className="text-[10px] tracking-[0.2em] uppercase text-[#c8a96e] font-medium mb-2 translate-y-2 group-hover:translate-y-0 opacity-0 group-hover:opacity-100 transition-all duration-500">
+        <span className="text-[10px] tracking-[0.2em] uppercase text-[#c8a96e] font-medium mb-2 translate-y-0 md:translate-y-2 md:group-hover:translate-y-0 opacity-100 md:opacity-0 md:group-hover:opacity-100 transition-all duration-500">
           {catLabels}
         </span>
         <h3
-          className={`text-[#f0ebe3] font-serif leading-tight translate-y-4 group-hover:translate-y-0 opacity-0 group-hover:opacity-100 transition-all duration-500 delay-75 ${
+          className={`text-[#f0ebe3] font-serif leading-tight translate-y-0 md:translate-y-4 md:group-hover:translate-y-0 opacity-100 md:opacity-0 md:group-hover:opacity-100 transition-all duration-500 delay-75 ${
             large ? "text-2xl md:text-3xl" : "text-xl"
           }`}
         >
           {post.emoji} {post.title}
         </h3>
-        <div className="mt-3 translate-y-4 group-hover:translate-y-0 opacity-0 group-hover:opacity-100 transition-all duration-500 delay-150">
+        <div className="mt-3 translate-y-0 md:translate-y-4 md:group-hover:translate-y-0 opacity-100 md:opacity-0 md:group-hover:opacity-100 transition-all duration-500 delay-150">
           <div className="w-8 h-8 rounded-full border border-[#e8d5b5]/20 flex items-center justify-center group-hover:border-[#c8a96e] transition-colors duration-300">
             <svg
               className="w-3 h-3 text-[#f0ebe3]"

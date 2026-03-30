@@ -120,7 +120,10 @@ export default function Footer() {
         </motion.div>
 
         {/* Bottom bar */}
-        <div className="mt-16 pt-8 border-t border-[#e8d5b5]/5 flex flex-col md:flex-row items-center justify-between gap-4">
+        <div
+          className="mt-16 pt-8 border-t border-[#e8d5b5]/5 flex flex-col md:flex-row items-center justify-between gap-4"
+          style={{ paddingBottom: "env(safe-area-inset-bottom)" }}
+        >
           <p className="text-[#9a8e7f]/30 text-xs tracking-wide">
             &copy; {new Date().getFullYear()} Drift of Éire. Made with ☘️ in Dublin.
           </p>

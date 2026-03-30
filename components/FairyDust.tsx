@@ -78,6 +78,12 @@ export default function FairyDust() {
     setMouseParticles((prev) => [...prev.slice(-40), ...newParticles]);
   }, []);
 
+  const [isMobile, setIsMobile] = useState(false);
+
+  useEffect(() => {
+    setIsMobile(window.innerWidth < 768);
+  }, []);
+
   useEffect(() => {
     if (typeof window !== "undefined" && window.innerWidth >= 768) {
       window.addEventListener("mousemove", handleMouseMove);
@@ -85,15 +91,11 @@ export default function FairyDust() {
     }
   }, [handleMouseMove]);
 
-  if (typeof window !== "undefined" && window.innerWidth < 768) {
-    return null;
-  }
-
   return (
     <div className="fixed inset-0 pointer-events-none z-[45] overflow-hidden">
       <AnimatePresence>
-        {/* Ambient particles */}
-        {particles.map((p) => {
+        {/* Ambient particles — fewer on mobile for performance */}
+        {(isMobile ? particles.slice(0, 20) : particles).map((p) => {
           if (p.type === "star") {
             return (
               <motion.div
@@ -186,8 +188,8 @@ export default function FairyDust() {
           );
         })}
 
-        {/* Mouse trail particles — BIG and GLOWY */}
-        {mouseParticles.map((p) =>
+        {/* Mouse trail particles — desktop only */}
+        {!isMobile && mouseParticles.map((p) =>
           p.type === "star" ? (
             <motion.div
               key={`m-${p.id}`}

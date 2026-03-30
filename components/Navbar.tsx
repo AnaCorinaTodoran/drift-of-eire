@@ -44,7 +44,10 @@ export default function Navbar() {
             : "bg-transparent"
         }`}
       >
-        <div className="max-w-7xl mx-auto px-6 lg:px-10 py-4 flex items-center justify-between">
+        <div
+          className="max-w-7xl mx-auto px-6 lg:px-10 py-4 flex items-center justify-between"
+          style={{ paddingTop: "max(1rem, env(safe-area-inset-top))" }}
+        >
           {/* Logo */}
           <Link href="/" className="relative group">
             <span className="text-xl font-bold tracking-wider font-serif">
@@ -136,6 +139,7 @@ export default function Navbar() {
             exit={{ opacity: 0 }}
             transition={{ duration: 0.4 }}
             className="fixed inset-0 z-40 bg-[#0d0c0a]/98 backdrop-blur-xl flex items-center justify-center"
+            style={{ paddingTop: "env(safe-area-inset-top)", paddingBottom: "env(safe-area-inset-bottom)" }}
           >
             <nav className="flex flex-col items-center gap-8">
               {links.map((link, i) => (
